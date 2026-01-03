@@ -1,0 +1,10 @@
+node_modules/
+.env
+.replit
+.upm/
+.cache/
+.config/
+dist/
+build/
+*.log
+.DS_Store

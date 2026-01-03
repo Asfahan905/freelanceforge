@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreelanceForge - AI Portfolio Builder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔨 FreelanceForge</h1>
+            <p class="tagline">Create your perfect freelancer portfolio with AI assistance</p>
+        </header>
+
+        <main>
+            <div class="form-container">
+                <h2>Build Your Portfolio</h2>
+                
+                <form id="portfolioForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="title">Professional Title</label>
+                        <input type="text" id="title" name="title" placeholder="Full Stack Developer" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bio">Bio</label>
+                        <textarea id="bio" name="bio" rows="4" placeholder="Tell us about yourself, your experience, and what makes you unique..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="skills">Skills (comma-separated)</label>
+                        <input type="text" id="skills" name="skills" placeholder="JavaScript, Python, React, Node.js" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="experience">Years of Experience</label>
+                        <input type="number" id="experience" name="experience" min="0" max="50" placeholder="5" required>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Generate Portfolio</button>
+                </form>
+            </div>
+
+            <div class="preview-container" id="previewContainer" style="display: none;">
+                <h2>Your Portfolio Preview</h2>
+                <div id="portfolioPreview" class="portfolio-card">
+                </div>
+                <button onclick="resetForm()" class="btn-secondary">Create Another</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 FreelanceForge - AI-Powered Portfolio Builder</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
