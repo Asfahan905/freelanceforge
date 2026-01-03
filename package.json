@@ -1,0 +1,16 @@
+{
+  "name": "freelanceforge",
+  "version": "1.0.0",
+  "description": "An AI-assisted interactive builder for creating freelancer portfolios and bio profiles",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["freelance", "portfolio", "ai", "bio"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
